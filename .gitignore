@@ -1,0 +1,10 @@
+.DS_Store
+*.pyc
+*.egg-info
+*.swp
+tags
+node_modules
+__pycache__
+scm_crm/public/frontend
+scm_crm/www/kontakte.html
+frontend/dist
