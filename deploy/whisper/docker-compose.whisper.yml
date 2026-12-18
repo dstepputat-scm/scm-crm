@@ -1,0 +1,32 @@
+# Ergänzung für docker-compose.stack.yml (Portainer-Stack von ERPNext)
+#
+# Transkriptionsdienst für Sprachnotizen: speaches (faster-whisper) mit OpenAI-kompatibler API.
+# Nur im internen Docker-Netz erreichbar (kein "ports:"-Eintrag). ERPNext erreicht ihn unter
+#   http://whisper:8000
+# (diese Adresse in "SCM CRM Settings" -> Whisper URL eintragen).
+#
+# Den Block "whisper" unter "services:" einfügen, das Volume unter "volumes:".
+# Er muss im selben Netz wie backend und queue-long laufen: im selben Stack ohne eigene
+# "networks:"-Angabe ist das automatisch so. Hat der Stack eigene Netze, dasselbe Netz eintragen.
+
+services:
+  whisper:
+    image: ghcr.io/speaches-ai/speaches:0.8.3-cpu
+    restart: unless-stopped
+    environment:
+      WHISPER__INFERENCE_DEVICE: cpu
+      WHISPER__COMPUTE_TYPE: int8      # schnell auf CPU, kaum Qualitätsverlust
+      WHISPER__CPU_THREADS: "4"        # an die Kerne von SCM-APP04 anpassen
+      STT_MODEL_TTL: "900"             # Modell nach 15 min ohne Nutzung aus dem RAM nehmen
+      ENABLE_UI: "false"
+      LOG_LEVEL: info
+    volumes:
+      - whisper-models:/home/ubuntu/.cache/huggingface/hub
+    deploy:
+      resources:
+        limits:
+          cpus: "4"                    # ERPNext darf nicht ausgebremst werden
+          memory: 3G
+
+volumes:
+  whisper-models:
