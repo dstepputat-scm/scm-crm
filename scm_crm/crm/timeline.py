@@ -23,11 +23,14 @@ def update_last_activity(doctype: str | None, name: str | None) -> None:
 		return
 	if not frappe.db.exists(doctype, name):
 		return
-	last = frappe.db.get_value(
+	last = frappe.get_all(
 		ACTIVITY,
-		{"reference_doctype": doctype, "reference_name": name, "docstatus": ["<", 2]},
-		"max(activity_date)",
+		filters={"reference_doctype": doctype, "reference_name": name, "docstatus": ["<", 2]},
+		pluck="activity_date",
+		order_by="activity_date desc",
+		limit=1,
 	)
+	last = last[0] if last else None
 	frappe.db.set_value(doctype, name, ORG_FIELDS[doctype]["last_activity"], last, update_modified=False)
 
 
@@ -36,11 +39,14 @@ def update_next_follow_up(doctype: str | None, name: str | None) -> None:
 		return
 	if not frappe.db.exists(doctype, name):
 		return
-	nxt = frappe.db.get_value(
+	nxt = frappe.get_all(
 		"ToDo",
-		{"reference_type": doctype, "reference_name": name, "status": "Open", "date": ["is", "set"]},
-		"min(date)",
+		filters={"reference_type": doctype, "reference_name": name, "status": "Open", "date": ["is", "set"]},
+		pluck="date",
+		order_by="date asc",
+		limit=1,
 	)
+	nxt = nxt[0] if nxt else None
 	frappe.db.set_value(doctype, name, ORG_FIELDS[doctype]["next_follow_up"], nxt, update_modified=False)
 
 

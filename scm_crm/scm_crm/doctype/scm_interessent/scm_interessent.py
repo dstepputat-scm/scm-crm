@@ -7,7 +7,7 @@ from frappe.model.document import Document
 
 from scm_crm.crm.constants import PROSPECT
 from scm_crm.crm.status import validate_org_status
-from scm_crm.utils.normalize import website_domain
+from scm_crm.utils.normalize import normalize_website, website_domain
 
 # Fields that may still change after conversion (bookkeeping only).
 _EDITABLE_AFTER_CONVERSION = {"last_activity", "next_follow_up", "modified", "modified_by"}
@@ -16,6 +16,7 @@ _EDITABLE_AFTER_CONVERSION = {"last_activity", "next_follow_up", "modified", "mo
 class SCMInteressent(Document):
 	def validate(self):
 		self.organization_name = (self.organization_name or "").strip()
+		self.website = normalize_website(self.website)
 		if self.email_domain:
 			self.email_domain = self.email_domain.strip().lower().lstrip("@")
 		elif self.website:

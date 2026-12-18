@@ -67,6 +67,14 @@ def website_domain(url: str | None) -> str:
 	return host.strip(".")
 
 
+def normalize_website(url: str | None) -> str:
+	"""Add "https://" if a website was entered without scheme ("www.foo.com" -> "https://www.foo.com")."""
+	url = (url or "").strip()
+	if url and not re.match(r"^[a-z][a-z0-9+.-]*://", url, re.I):
+		url = "https://" + url
+	return url
+
+
 def normalize_phone(phone: str | None, default_country: str | None = None) -> str:
 	"""Return the phone number in E.164 format, or "" if it cannot be parsed.
 
