@@ -1,0 +1,233 @@
+A follow-up needs a description and a responsible person.,Eine Wiedervorlage braucht eine Beschreibung und einen Zuständigen.
+ACT-.YYYY.-,ACT-.YYYY.-
+API Usage,API-Verbrauch
+"An activity can only refer to a prospect, customer or supplier.","Eine Aktivität kann sich nur auf einen Interessenten, Kunden oder Lieferanten beziehen."
+Anthropic API Key,Anthropic-API-Schlüssel
+Anthropic API error {0}: {1},Fehler der Anthropic API {0}: {1}
+Audio,Audio
+"Before changing the status to ""{0}"", please fill in: {1}","Bevor der Status auf „{0}“ wechseln kann, bitte ausfüllen: {1}"
+Business Card,Visitenkarte
+CRM Status,CRM-Status
+CRM User,CRM-Benutzer
+Captured At,Erfasst am
+Captured By,Erfasst von
+Card Back,Karte Rückseite
+Card Front,Karte Vorderseite
+"Card recognition failed, please enter the data manually.",Die Kartenerkennung ist fehlgeschlagen. Bitte die Daten von Hand eingeben.
+Claude API,Claude API
+Contract From,Vertrag von
+Contract To,Vertrag bis
+Conversation at {0},Gespräch auf {0}
+Conversation with {0},Gespräch mit {0}
+Conversion,Konvertierung
+Converted to,Konvertiert zu
+Converted to (Type),Konvertiert zu (Typ)
+Customer Group of Distributors,Kundengruppe der Distributoren
+Customer Visit,Kundenbesuch
+Data entered on the device before upload.,Auf dem Gerät eingegebene Daten vor dem Hochladen.
+Default Follow-up (days),Standard-Wiedervorlage (Tage)
+Default Phone Region,Standard-Telefonregion
+Dismissed,Verworfen
+Dormant,Ruhend
+E-Mail,E-Mail
+E-Mail Domain,E-Mail-Domain
+Effort for Business Cards,Aufwand Visitenkarten
+Effort for Voice Notes,Aufwand Sprachnotizen
+Entered Data,Eingegebene Daten
+Exclusive,Exklusiv
+Exclusivity,Exklusivität
+Follow-up,Wiedervorlage
+"For individuals, the name of the person.",Bei Einzelpersonen der Name der Person.
+Free text if the source is not a trade fair.,"Freitext, wenn die Herkunft keine Messe ist."
+Further Countries / Sales Territory,Weitere Länder / Vertriebsgebiet
+INT-.YYYY.-,INT-.YYYY.-
+ISO country code used for phone numbers without country prefix.,ISO-Ländercode für Telefonnummern ohne Ländervorwahl.
+In Contact,In Kontakt
+In progress,In Bearbeitung
+"Internal address of the transcription service, e.g. http://whisper:8000","Interne Adresse des Transkriptionsdienstes, z. B. http://whisper:8000"
+Invalid capture ID.,Ungültige Erfassungs-ID.
+Last Activity,Letzte Aktivität
+Missing information,Angaben fehlen
+Model for Business Cards,Modell für Visitenkarten
+Model for Voice Notes,Modell für Sprachnotizen
+Next Follow-up,Nächste Wiedervorlage
+No Anthropic API key is set in SCM CRM Settings.,In den SCM-CRM-Einstellungen ist kein Anthropic-API-Schlüssel hinterlegt.
+No Whisper URL is set in SCM CRM Settings.,In den SCM-CRM-Einstellungen ist keine Whisper-URL hinterlegt.
+"No activity for {0} months: set {1} to ""{2}""?",Seit {0} Monaten keine Aktivität: {1} auf „{2}“ setzen?
+Non-exclusive,Nicht exklusiv
+Not required,Nicht erforderlich
+Occasion,Anlass
+Organization Type,Organisationstyp
+Person,Person
+Phone numbers that could not be stored: {0},"Telefonnummern, die nicht übernommen werden konnten: {0}"
+Please enter a company or an e-mail address.,Bitte eine Firma oder eine E-Mail-Adresse angeben.
+"Please enter a reason for the status ""Dormant"".",Bitte einen Grund für den Status „Ruhend“ angeben.
+Please enter the name of the person.,Bitte den Namen der Person angeben.
+Please log in.,Bitte anmelden.
+Please select an organization or a person.,Bitte eine Organisation oder eine Person auswählen.
+Please select the reference type.,Bitte den Bezugstyp auswählen.
+Processing Error,Verarbeitungsfehler
+Rate limit of the Anthropic API reached. Please try again shortly.,Das Anfragelimit der Anthropic API ist erreicht. Bitte gleich noch einmal versuchen.
+Reason for Dormant,Grund für „Ruhend“
+Reason missing,Grund fehlt
+Recognized Card Data,Erkannte Kartendaten
+Recognizing,Wird erkannt
+Referral,Empfehlung
+Region,Region
+Registered,Registriert
+Registration / Approval in Country,Registrierung / Zulassung im Land
+Registration Notes,Hinweise zur Registrierung
+SCM Aktivitaet,SCM Aktivität
+SCM Aufgabenvorschlag,SCM Aufgabenvorschlag
+SCM CRM,SCM CRM
+SCM CRM Settings,SCM-CRM-Einstellungen
+SCM Erfassung,SCM Erfassung
+SCM Interessent,SCM Interessent
+SCM Land,SCM Land
+SCM Messe,SCM Messe
+Sales: potential customer or partner. Purchasing: potential supplier.,Vertrieb: potenzieller Kunde oder Partner. Einkauf: potenzieller Lieferant.
+Sample / Offer,Muster / Angebot
+"Suggest ""Dormant"" after (months without activity)",„Ruhend“ vorschlagen nach (Monaten ohne Aktivität)
+Suggested Tasks,Vorgeschlagene Aufgaben
+Suggestion not found.,Vorschlag nicht gefunden.
+Summarizing,Wird zusammengefasst
+Supplier Group for Conversion,Lieferantengruppe für die Konvertierung
+The Anthropic API could not be reached.,Die Anthropic API ist nicht erreichbar.
+The Anthropic API key was rejected.,Der Anthropic-API-Schlüssel wurde abgelehnt.
+The answer of the model was cut off.,Die Antwort des Modells wurde abgeschnitten.
+The file {0} is too large.,Die Datei {0} ist zu groß.
+The model returned no valid JSON.,Das Modell hat kein gültiges JSON geliefert.
+The request was declined by the model.,Das Modell hat die Anfrage abgelehnt.
+The selected organization does not exist.,Die ausgewählte Organisation gibt es nicht.
+The selected person does not exist.,Die ausgewählte Person gibt es nicht.
+The transcription service could not be reached: {0},Der Transkriptionsdienst ist nicht erreichbar: {0}
+The transcription service returned error {0}: {1},Der Transkriptionsdienst meldet Fehler {0}: {1}
+This capture belongs to another user.,Diese Erfassung gehört einem anderen Benutzer.
+This capture has no business card photo.,Diese Erfassung hat kein Kartenfoto.
+This prospect was converted to {0} {1} and can no longer be edited.,Dieser Interessent wurde zu {0} {1} konvertiert und kann nicht mehr bearbeitet werden.
+To Review,Zu prüfen
+Trade Fair,Messe
+Trade Fair Conversation,Messegespräch
+Transcribing,Wird abgeschrieben
+Transcript,Abschrift
+Transcription (Whisper),Transkription (Whisper)
+"Unexpected error, see Error Log.","Unerwarteter Fehler, siehe Fehlerprotokoll."
+Voice Note,Sprachnotiz
+Whisper Model,Whisper-Modell
+Whisper URL,Whisper-URL
+"You need the role ""CRM User"" to use the CRM.",Für das CRM ist die Rolle „CRM-Benutzer“ nötig.
+high,hoch
+low,niedrig
+medium,mittel
+Accepted,Übernommen,SCM Interessent
+Accepted,Übernommen,SCM Aktivitaet
+Accepted,Übernommen,SCM Erfassung
+Accepted,Übernommen,SCM Messe
+Accepted,Übernommen,SCM CRM Settings
+Accepted,Übernommen,SCM Aufgabenvorschlag
+Accepted,Übernommen,Customer
+Accepted,Übernommen,Supplier
+Call,Telefonat,SCM Interessent
+Call,Telefonat,SCM Aktivitaet
+Call,Telefonat,SCM Erfassung
+Call,Telefonat,SCM Messe
+Call,Telefonat,SCM CRM Settings
+Call,Telefonat,SCM Aufgabenvorschlag
+Call,Telefonat,Customer
+Call,Telefonat,Supplier
+Capture,Erfassung,SCM Interessent
+Capture,Erfassung,SCM Aktivitaet
+Capture,Erfassung,SCM Erfassung
+Capture,Erfassung,SCM Messe
+Capture,Erfassung,SCM CRM Settings
+Capture,Erfassung,SCM Aufgabenvorschlag
+Capture,Erfassung,Customer
+Capture,Erfassung,Supplier
+City,Ort,SCM Interessent
+City,Ort,SCM Aktivitaet
+City,Ort,SCM Erfassung
+City,Ort,SCM Messe
+City,Ort,SCM CRM Settings
+City,Ort,SCM Aufgabenvorschlag
+City,Ort,Customer
+City,Ort,Supplier
+Date,Datum,SCM Interessent
+Date,Datum,SCM Aktivitaet
+Date,Datum,SCM Erfassung
+Date,Datum,SCM Messe
+Date,Datum,SCM CRM Settings
+Date,Datum,SCM Aufgabenvorschlag
+Date,Datum,Customer
+Date,Datum,Supplier
+Distributor,Distributor,SCM Interessent
+Distributor,Distributor,SCM Aktivitaet
+Distributor,Distributor,SCM Erfassung
+Distributor,Distributor,SCM Messe
+Distributor,Distributor,SCM CRM Settings
+Distributor,Distributor,SCM Aufgabenvorschlag
+Distributor,Distributor,Customer
+Distributor,Distributor,Supplier
+Name,Name,SCM Interessent
+Name,Name,SCM Aktivitaet
+Name,Name,SCM Erfassung
+Name,Name,SCM Messe
+Name,Name,SCM CRM Settings
+Name,Name,SCM Aufgabenvorschlag
+Name,Name,Customer
+Name,Name,Supplier
+Note,Notiz,SCM Interessent
+Note,Notiz,SCM Aktivitaet
+Note,Notiz,SCM Erfassung
+Note,Notiz,SCM Messe
+Note,Notiz,SCM CRM Settings
+Note,Notiz,SCM Aufgabenvorschlag
+Note,Notiz,Customer
+Note,Notiz,Supplier
+Organization,Organisation,SCM Interessent
+Organization,Organisation,SCM Aktivitaet
+Organization,Organisation,SCM Erfassung
+Organization,Organisation,SCM Messe
+Organization,Organisation,SCM CRM Settings
+Organization,Organisation,SCM Aufgabenvorschlag
+Organization,Organisation,Customer
+Organization,Organisation,Supplier
+Other,Sonstiges,SCM Interessent
+Other,Sonstiges,SCM Aktivitaet
+Other,Sonstiges,SCM Erfassung
+Other,Sonstiges,SCM Messe
+Other,Sonstiges,SCM CRM Settings
+Other,Sonstiges,SCM Aufgabenvorschlag
+Other,Sonstiges,Customer
+Other,Sonstiges,Supplier
+Processing,Verarbeitung,SCM Interessent
+Processing,Verarbeitung,SCM Aktivitaet
+Processing,Verarbeitung,SCM Erfassung
+Processing,Verarbeitung,SCM Messe
+Processing,Verarbeitung,SCM CRM Settings
+Processing,Verarbeitung,SCM Aufgabenvorschlag
+Processing,Verarbeitung,Customer
+Processing,Verarbeitung,Supplier
+Responsible,Zuständig,SCM Interessent
+Responsible,Zuständig,SCM Aktivitaet
+Responsible,Zuständig,SCM Erfassung
+Responsible,Zuständig,SCM Messe
+Responsible,Zuständig,SCM CRM Settings
+Responsible,Zuständig,SCM Aufgabenvorschlag
+Responsible,Zuständig,Customer
+Responsible,Zuständig,Supplier
+Source,Herkunft,SCM Interessent
+Source,Herkunft,SCM Aktivitaet
+Source,Herkunft,SCM Erfassung
+Source,Herkunft,SCM Messe
+Source,Herkunft,SCM CRM Settings
+Source,Herkunft,SCM Aufgabenvorschlag
+Source,Herkunft,Customer
+Source,Herkunft,Supplier
+Type,Typ,SCM Interessent
+Type,Typ,SCM Aktivitaet
+Type,Typ,SCM Erfassung
+Type,Typ,SCM Messe
+Type,Typ,SCM CRM Settings
+Type,Typ,SCM Aufgabenvorschlag
+Type,Typ,Customer
+Type,Typ,Supplier
