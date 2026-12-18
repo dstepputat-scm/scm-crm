@@ -1,0 +1,158 @@
+{
+ "actions": [],
+ "creation": "2026-12-18 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_claude",
+  "anthropic_api_key",
+  "card_model",
+  "card_effort",
+  "column_break_claude",
+  "note_model",
+  "note_effort",
+  "section_whisper",
+  "whisper_url",
+  "column_break_whisper",
+  "whisper_model",
+  "section_rules",
+  "dormant_after_months",
+  "default_phone_region",
+  "column_break_rules",
+  "default_follow_up_days",
+  "supplier_group",
+  "distributor_group"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_claude",
+   "fieldtype": "Section Break",
+   "label": "Claude API"
+  },
+  {
+   "fieldname": "anthropic_api_key",
+   "fieldtype": "Password",
+   "label": "Anthropic API Key",
+   "length": 200
+  },
+  {
+   "default": "claude-opus-5-5",
+   "fieldname": "card_model",
+   "fieldtype": "Data",
+   "label": "Model for Business Cards"
+  },
+  {
+   "default": "medium",
+   "fieldname": "card_effort",
+   "fieldtype": "Select",
+   "label": "Effort for Business Cards",
+   "options": "low\nmedium\nhigh"
+  },
+  {
+   "fieldname": "column_break_claude",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "claude-opus-5-5",
+   "fieldname": "note_model",
+   "fieldtype": "Data",
+   "label": "Model for Voice Notes"
+  },
+  {
+   "default": "low",
+   "fieldname": "note_effort",
+   "fieldtype": "Select",
+   "label": "Effort for Voice Notes",
+   "options": "low\nmedium\nhigh"
+  },
+  {
+   "fieldname": "section_whisper",
+   "fieldtype": "Section Break",
+   "label": "Transcription (Whisper)"
+  },
+  {
+   "description": "Internal address of the transcription service, e.g. http://whisper:8000",
+   "fieldname": "whisper_url",
+   "fieldtype": "Data",
+   "label": "Whisper URL"
+  },
+  {
+   "fieldname": "column_break_whisper",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Systran/faster-whisper-small",
+   "fieldname": "whisper_model",
+   "fieldtype": "Data",
+   "label": "Whisper Model"
+  },
+  {
+   "fieldname": "section_rules",
+   "fieldtype": "Section Break",
+   "label": "Rules"
+  },
+  {
+   "default": "12",
+   "fieldname": "dormant_after_months",
+   "fieldtype": "Int",
+   "label": "Suggest \"Dormant\" after (months without activity)"
+  },
+  {
+   "default": "DE",
+   "description": "ISO country code used for phone numbers without country prefix.",
+   "fieldname": "default_phone_region",
+   "fieldtype": "Data",
+   "label": "Default Phone Region",
+   "length": 2
+  },
+  {
+   "fieldname": "column_break_rules",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "7",
+   "fieldname": "default_follow_up_days",
+   "fieldtype": "Int",
+   "label": "Default Follow-up (days)"
+  },
+  {
+   "fieldname": "supplier_group",
+   "fieldtype": "Link",
+   "label": "Supplier Group for Conversion",
+   "options": "Supplier Group"
+  },
+  {
+   "fieldname": "distributor_group",
+   "fieldtype": "Link",
+   "label": "Customer Group of Distributors",
+   "options": "Customer Group"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-18 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SCM CRM",
+ "name": "SCM CRM Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "export": 0,
+   "print": 1,
+   "read": 1,
+   "report": 0,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

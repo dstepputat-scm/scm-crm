@@ -1,0 +1,12 @@
+[
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "doctype": "Role",
+  "is_custom": 0,
+  "name": "CRM User",
+  "restrict_to_domain": null,
+  "role_name": "CRM User",
+  "two_factor_auth": 0
+ }
+]
